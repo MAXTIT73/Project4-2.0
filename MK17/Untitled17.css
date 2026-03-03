@@ -1,0 +1,401 @@
+:root{
+    --color1: #194F82;
+    --color2: #FFC10D;
+    --color3: #FFFFFF;
+    --color4: #000000;
+}
+
+body{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.left_alpha{
+    width: 22%;
+    height: 100%;
+}
+
+.top_beta_left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 17.1%;
+}
+
+.center_beta_left{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    width: 100%;
+    height: 69.3%;
+}
+
+.down_beta_left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 13.6%;
+    background-color: #194F82;
+    color: white;
+}
+
+.right_alpha{
+    display: flex;
+    flex-direction: column;
+    width: 78%;
+    height: 100%;
+}
+
+.top_beta_right{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    width: 100%;
+    height: 13.5%;
+    background-color: #194F82;
+}
+
+.center_beta_right{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 72.9%;
+}
+
+.down_beta_right{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 13.6%;
+    background-color: #ffc10d;
+}
+
+.left_charlie{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 100%;
+}
+
+.right_charlie{
+    width: 52%;
+    height: 100%;
+}
+
+.top_delta{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 30%;
+    background-color: #194F82;
+}
+
+.center_delta{
+    width: 100%;
+    height: 65%;
+    background-color: darkgreen;
+}
+
+
+.down_charlie{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    min-width: 370px;
+    height: 85%;
+    background-color:rgb(145, 74, 23);
+    margin: 0 0 0 58px;
+}
+
+.left_down_delta{
+    width: 45%;
+    height: 90%;
+    background-color: darkseagreen;
+}
+
+.right_down_delta{
+    width: 45%;
+    height: 90%;
+    background-color: deeppink;
+}
+
+.down_charlie1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    min-width: 370px;
+    height: 85%;
+    background-color: rgb(3, 223, 223);
+    margin: 0 0 0 58px;
+}
+
+.left_down_delta1{
+    width: 45%;
+    height: 90%;
+    background-color: rgb(255, 251, 20);
+}
+
+
+.center_beta_left p{
+    font-size: 35px;
+    color:rgb(255, 187, 0)
+}
+
+.left_charlie{
+    font-size: 22px;
+}
+
+.top_beta_right img{
+    width: 8%;
+    margin: 35px;
+}
+
+.top_beta_right p{
+    font-size: 30px;
+    color: white
+}
+
+ul{
+    list-style-position: inside;
+}
+
+li:nth-child(even){
+    background-color: #ffc10d;
+    border-radius: 5px;
+}
+
+.left_charlie{
+    font-size: 18px;
+}
+
+.top_beta_right ul, li{
+    font-size: 30px;
+}
+
+.top_beta_left img{
+    width: 340px;
+}
+
+.center_beta_right p{
+    font-size: 40px;
+}
+
+.left_echo{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+    width: 30%;
+    height: 90%;
+    margin: 15px;
+}
+
+.right_echo{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:center;
+    width: 30%;
+    height: 90%;
+    margin: 15px;
+}
+
+.top_delta p{
+    font-size: 25px;
+}
+
+.left_echo, .right_echo p{
+    color: #ffc10d;
+}
+
+.down_charlie2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    min-width: 370px;
+    height: 85%;
+    background-color: rgb(211, 144, 0);
+    margin: 0 0 0 58px;
+}
+
+.left_down_delta2{
+    width: 45%;
+    height: 90%;
+    background-color: darkseagreen;
+}
+
+.right_down_delta2{
+    width: 45%;
+    height: 90%;
+    background-color: deeppink;
+}
+
+.down_charlie3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    min-width: 370px;
+    height: 85%;
+    background-color: darkslategrey;
+    margin: 0 0 0 58px;
+}
+
+.left_down_delta3{
+    width: 45%;
+    height: 90%;
+    background-color: darkseagreen;
+}
+
+.right_down_delta3{
+    width: 45%;
+    height: 90%;
+    background-color: deeppink;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+.right_down_delta, .right_down_delta2, .right_down_delta3, .right_down_delta1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.right_down_delta p, .right_down_delta2 p, .right_down_delta3 p, .right_down_delta1 p{
+    color: white;
+    font-size: 19px;
+    margin: 0;
+}
+
+.down_beta_right{
+    overflow-x: auto;
+}
+
+.right_down_delta1{
+    width: 45%;
+    height: 90%;
+    background-color: deeppink;
+}
+
+.left_down_delta3{
+    width: 45%;
+    height: 90%;
+    background-color: darkseagreen;
+}
+
+.left_charlie ul, li, br{
+    font-size: 27px;
+}
+
+.right_echo p{
+    margin: 0;
+    padding: 0;
+}
+
+.left_charlie ul{
+    padding: 0;
+    margin: 0;
+}
+
+.Fcenter p, .Fdown p, .Fright p, .FleftDR p, .FleftMR p, .FleftRH p{
+    font-size: 25px;
+}
+
+.Ftop{
+    display: flex;
+    flex-direction: row;
+}
+
+.Fcenter{
+    display: flex;
+    flex-direction: row;
+}
+
+.Fdown{
+    display: flex;
+    flex-direction: row;
+}
+
+.FalphaD{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+
+}
+
+.Fleft{
+    display: flex;
+    flex-direction: column;
+}
+
+.FleftDR, .FleftMR, .FleftRH{
+    display: flex;
+    flex-direction: row;
+    background-color: #FFC10D;
+}
+
+.Fright{
+    display: flex;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+
+}
+
+.Fleft{
+    width: 50%;
+    height: 100%;
+}
+
+select{
+    background-color: #194F82;
+}
+
+input{
+    background-color: #194F82;
+}
+
+button{
+    background-color: #FFC10D;
+}
+
+
+.FdownD{
+    display: flex;
+    justify-content: end;
+}
+
+.Ftop{
+    display: flex;
+    justify-content: space-around;
+}
+
+.Fcenter input, .Fdown input{
+    height: 15px;
+}
+
+.Fcenter, .Fdown{
+    display: flex;
+    align-items: center;
+}
